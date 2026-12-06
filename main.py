@@ -23,3 +23,10 @@ if num %2 == 0:
     print("Even number")
 else:
     print("Odd number")
+
+    
+a = 18
+if a >= 18:
+    print("Adult")
+else:
+    print("minor")
