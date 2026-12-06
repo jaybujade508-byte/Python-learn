@@ -9,3 +9,6 @@ print(a != b)
 number = int(input("Enter a number :"))
 
 print(number)
+
+for i in range(10):
+    print(i)
